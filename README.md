@@ -1,4 +1,4 @@
-# 📊 Olist E-Commerce Analytics Dashboard (SQL + Power BI)
+# 📊 Brazil E-Commerce Analytics Dashboard (SQL + Power BI)
 
 An **end-to-end data analytics & business intelligence project** built using the **Olist Brazilian E-commerce dataset**.
 This project demonstrates how raw relational data can be transformed using **SQL** and visualized through **Power BI** to generate meaningful business insights.
