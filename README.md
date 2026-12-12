@@ -39,6 +39,14 @@ Multiple tables were joined using **primary & foreign keys** to create an analys
 
 ---
 
+## Statistical Analysis 
+ (96,470 delivered orders)
+6.8% of orders arrived after the estimated date.
+Late orders averaged a 2.27 review score vs 4.29 for on-time orders, and got 1–2 stars 6.7x as often (62.4% vs 9.3%, p < 0.001).
+Late rates ranged from 4.0% (PR) to 17.4% (MA) among states with 500+ orders, though state alone is only weakly associated with lateness (Cramér's V = 0.13).
+Card orders paid in installments had a median value of R$134 vs R$71 for single payments.
+Card orders were slightly larger than boleto orders (median R$109 vs R$94), a small effect.
+
 ## 🔄 Data Preparation (SQL)
 
 Key SQL operations performed:
